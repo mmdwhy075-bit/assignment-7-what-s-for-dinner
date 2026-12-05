@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>What's For Dinner</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="./css/main.css">
+</head>
+
+<body>
+
+    <header class="topbar">
+        <div class="nav-container">
+
+            <a href="#" class="brand">
+                <span class="brand-icon">🍴</span>
+
+                <span>
+                    <strong>What's For Dinner</strong>
+                    <small>Your daily meal inspiration</small>
+                </span>
+            </a>
+
+            <div class="nav-actions">
+                <button class="header-icon" id="savedButton">🔖</button>
+                <button class="header-icon" id="historyButton">◷</button>
+                <button class="header-icon" id="settingsButton">⚙</button>
+                <img src="./avatar-2 (1).jpg" alt="">
+            </div>
+
+        </div>
+    </header>
+
+
+    <main class="page">
+
+        <section class="recipe-card">
+
+            <div class="visual-side">
+
+                <img
+                    id="recipeImage"
+                    class="food-image"
+                    src="https://images.unsplash.com/photo-1551504734-5ee1c4a1479b?auto=format&fit=crop&w=1000&q=85"
+                    alt="Food"
+                >
+
+                <div class="rating-pill">
+                    <span>★</span>
+                    <b id="rating">4.6</b>
+                    <small>(278 reviews)</small>
+                </div>
+
+                <div class="quick-info">
+
+                    <div class="info-item">
+                        <span class="info-icon orange">◷</span>
+                        <small>Prep Time</small>
+                        <strong id="prepTime">15 min</strong>
+                    </div>
+
+                    <div class="info-item">
+                        <span class="info-icon red">♨</span>
+                        <small>Cook Time</small>
+                        <strong id="cookTime">20 min</strong>
+                    </div>
+
+                    <div class="info-item">
+                        <span class="info-icon blue">♟</span>
+                        <small>Servings</small>
+                        <strong id="servings">4 people</strong>
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <div class="details-side">
+
+                <div class="recipe-heading">
+
+                    <div>
+
+                        <div class="tags">
+                            <span class="tag easy" id="difficulty">Easy</span>
+                            <span class="tag cuisine" id="cuisine">American</span>
+                        </div>
+
+                        <h1 id="recipeTitle">Beef Tacos</h1>
+
+                        <p id="recipeDescription">
+                            Flavorful Mexican tacos with seasoned ground beef
+                        </p>
+
+                    </div>
+
+                    <div class="recipe-actions">
+                        <button class="square-btn" id="bookmarkButton">🔖</button>
+                        <button class="square-btn" id="shareButton">•</button>
+                    </div>
+
+                </div>
+
+
+                <nav class="tabs">
+
+                    <button class="tab active" data-tab="ingredients">
+                        ☷ <span>Ingredients</span>
+                    </button>
+
+                    <button class="tab" data-tab="instructions">
+                        ▣ <span>Instructions</span>
+                    </button>
+
+                    <button class="tab" data-tab="nutrition">
+                        ◕ <span>Nutrition</span>
+                    </button>
+
+                    <button class="tab" data-tab="tips">
+                        ♟ <span>Chef's Tips</span>
+                    </button>
+
+                </nav>
+
+
+                <section class="tab-content" id="tabContent"></section>
+
+
+                <div class="bottom-area">
+
+                    <button class="another-button" id="anotherButton">
+                        ⟳ &nbsp;Try Another Recipe
+                    </button>
+
+                    <span class="saved-message" id="savedMessage"></span>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <script src="./js/main.js"></script>
+
+</body>
+</html>
